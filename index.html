@@ -927,11 +927,11 @@ function buildPdf(){
   doc.text("Signature (obligatoire)",L,y);
   if(hasSig){
     var ratio=pad.width/pad.height,w=45,h=w/ratio;
-    if(h>14){ h=14; w=h*ratio; }
-    doc.addImage(sigImage(),"JPEG",L+52,y-h+5,w,h);
+    if(h>26){ h=26; w=h*ratio; }
+    doc.addImage(sigImage(),"JPEG",L+52,y-10,w,h);
   }
   doc.setFontSize(6.5);
-  doc.text("Toute fausse déclaration est passible des sanctions prévues à l'article 313-1 du Code Pénal",L,y+14);
+  doc.text("Toute fausse déclaration est passible des sanctions prévues à l'article 313-1 du Code Pénal",L,y+22);
   doc.setFont("helvetica","normal"); doc.setFontSize(7);
   doc.text("Parrainage",R,y+4,{align:"right"});
   return doc;
